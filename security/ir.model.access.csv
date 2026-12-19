@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_lista_tarefas_lista_tarefas,lista_tarefas.lista_tarefas,model_lista_tarefas_lista_tarefas,base.group_user,1,1,1,1

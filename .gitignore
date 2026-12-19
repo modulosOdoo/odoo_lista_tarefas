@@ -1,0 +1,31 @@
+# Ficheiros temporais de Python
+__pycache__/
+*.py[cod]
+
+# Contornos virtuais
+.venv/
+venv/
+
+# Configuracións locais e credenciais
+.env
+.env.*
+odoo.conf
+
+# Ficheiros de rexistro
+*.log
+
+# Bases de datos e copias de seguridade
+*.dump
+*.backup
+*.sqlite3
+
+# Ficheiros temporais de desenvolvemento
+.pytest_cache/
+.coverage
+
+# Configuración local do IDE
+.idea/
+
+# Ficheiros do sistema
+.DS_Store
+Thumbs.db

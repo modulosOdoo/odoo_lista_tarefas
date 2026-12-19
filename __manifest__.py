@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {
-    'name': "lista_tarefas",
+    'name': "odoo_lista_tarefas",
 
     'summary': "Short (1 phrase/line) summary of the module's purpose",
 

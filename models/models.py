@@ -3,9 +3,9 @@
 # from odoo import models, fields, api
 
 
-# class lista_tarefas(models.Model):
-#     _name = 'lista_tarefas.lista_tarefas'
-#     _description = 'lista_tarefas.lista_tarefas'
+# class odoo_lista_tarefas(models.Model):
+#     _name = 'odoo_lista_tarefas.odoo_lista_tarefas'
+#     _description = 'odoo_lista_tarefas.odoo_lista_tarefas'
 
 #     name = fields.Char()
 #     value = fields.Integer()

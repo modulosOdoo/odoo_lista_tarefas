@@ -3,20 +3,20 @@
 
 
 # class ListaTarefas(http.Controller):
-#     @http.route('/lista_tarefas/lista_tarefas', auth='public')
+#     @http.route('/odoo_lista_tarefas/odoo_lista_tarefas', auth='public')
 #     def index(self, **kw):
 #         return "Hello, world"
 
-#     @http.route('/lista_tarefas/lista_tarefas/objects', auth='public')
+#     @http.route('/odoo_lista_tarefas/odoo_lista_tarefas/objects', auth='public')
 #     def list(self, **kw):
-#         return http.request.render('lista_tarefas.listing', {
-#             'root': '/lista_tarefas/lista_tarefas',
-#             'objects': http.request.env['lista_tarefas.lista_tarefas'].search([]),
+#         return http.request.render('odoo_lista_tarefas.listing', {
+#             'root': '/odoo_lista_tarefas/odoo_lista_tarefas',
+#             'objects': http.request.env['odoo_lista_tarefas.odoo_lista_tarefas'].search([]),
 #         })
 
-#     @http.route('/lista_tarefas/lista_tarefas/objects/<model("lista_tarefas.lista_tarefas"):obj>', auth='public')
+#     @http.route('/odoo_lista_tarefas/odoo_lista_tarefas/objects/<model("odoo_lista_tarefas.odoo_lista_tarefas"):obj>', auth='public')
 #     def object(self, obj, **kw):
-#         return http.request.render('lista_tarefas.object', {
+#         return http.request.render('odoo_lista_tarefas.object', {
 #             'object': obj
 #         })
 
